@@ -1,6 +1,6 @@
 # Open Service Knowledge Model · 0.1.0 draft
 
-This is an experimental proposal from the Rooksaga project. Its working title carries no endorsement or formal standards status. It is designed for independent implementations.
+This is an experimental proposal from the [Rooksaga](https://rooksaga.com) project. Its working title carries no endorsement or formal standards status. It is designed for independent implementations.
 
 ## Try it offline
 
