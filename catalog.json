@@ -1,0 +1,206 @@
+{
+  "$comment": "SPDX-License-Identifier: Apache-2.0",
+  "version": "0.1.0",
+  "classes": {
+    "compute": {
+      "label": "Compute",
+      "parent": null
+    },
+    "host": {
+      "label": "Host",
+      "parent": "compute"
+    },
+    "virtual-machine": {
+      "label": "Virtual machine",
+      "parent": "compute"
+    },
+    "container": {
+      "label": "Container",
+      "parent": "compute"
+    },
+    "storage-system": {
+      "label": "Storage system",
+      "parent": "compute"
+    },
+    "network": {
+      "label": "Network",
+      "parent": null
+    },
+    "network-device": {
+      "label": "Network device",
+      "parent": "network"
+    },
+    "network-segment": {
+      "label": "Network segment",
+      "parent": "network"
+    },
+    "ip-address": {
+      "label": "IP address",
+      "parent": "network"
+    },
+    "software": {
+      "label": "Software",
+      "parent": null
+    },
+    "software-instance": {
+      "label": "Software instance",
+      "parent": "software"
+    },
+    "application": {
+      "label": "Application",
+      "parent": "software"
+    },
+    "software-component": {
+      "label": "Software component",
+      "parent": "software"
+    },
+    "capability": {
+      "label": "Capability",
+      "parent": "software"
+    },
+    "delivery": {
+      "label": "Delivery",
+      "parent": null
+    },
+    "proxy-route": {
+      "label": "Proxy route",
+      "parent": "delivery"
+    },
+    "dns-record": {
+      "label": "DNS record",
+      "parent": "delivery"
+    },
+    "endpoint": {
+      "label": "Endpoint",
+      "parent": "delivery"
+    },
+    "certificate": {
+      "label": "Certificate",
+      "parent": "delivery"
+    },
+    "service": {
+      "label": "Service",
+      "parent": null
+    },
+    "business-service": {
+      "label": "Business service",
+      "parent": "service"
+    },
+    "technical-service": {
+      "label": "Technical service",
+      "parent": "service"
+    }
+  },
+  "relationships": {
+    "depends-on": {
+      "label": "depends on",
+      "inverse": "required by",
+      "direction": "from-to"
+    },
+    "runs-on": {
+      "label": "runs on",
+      "inverse": "hosts",
+      "direction": "from-to"
+    },
+    "supports": {
+      "label": "supports",
+      "inverse": "supported by",
+      "direction": "from-to"
+    },
+    "routes-to": {
+      "label": "routes to",
+      "inverse": "receives traffic from",
+      "direction": "from-to"
+    },
+    "monitors": {
+      "label": "monitors",
+      "inverse": "monitored by",
+      "direction": "from-to"
+    },
+    "part-of": {
+      "label": "part of",
+      "inverse": "contains",
+      "direction": "from-to"
+    }
+  },
+  "attributes": {
+    "hostname": {
+      "type": "string",
+      "meaning": "Host name as reported by a source"
+    },
+    "address": {
+      "type": "string",
+      "meaning": "Observed network address or name"
+    },
+    "serial": {
+      "type": "string",
+      "meaning": "Manufacturer identifier within its issuing scope"
+    },
+    "mac": {
+      "type": "string",
+      "meaning": "Observed network interface address"
+    },
+    "version": {
+      "type": "string",
+      "meaning": "Reported software version"
+    },
+    "kind": {
+      "type": "string",
+      "meaning": "Provider-specific resource type"
+    },
+    "group": {
+      "type": "string",
+      "meaning": "Source grouping, independent of physical placement"
+    },
+    "location": {
+      "type": "string",
+      "meaning": "Reported location text awaiting review"
+    },
+    "enabled": {
+      "type": "boolean",
+      "meaning": "Configured activation state"
+    },
+    "running": {
+      "type": "boolean",
+      "meaning": "Observed execution state"
+    },
+    "domains": {
+      "type": "string",
+      "meaning": "Names accepted by a forwarding rule"
+    },
+    "backend": {
+      "type": "string",
+      "meaning": "Receiving host name or address"
+    },
+    "protocol": {
+      "type": "string",
+      "meaning": "Communication scheme"
+    },
+    "port": {
+      "type": "integer",
+      "meaning": "Transport port number"
+    },
+    "type": {
+      "type": "string",
+      "meaning": "Record type"
+    },
+    "value": {
+      "type": "string",
+      "meaning": "Published record value"
+    },
+    "ttl": {
+      "type": "integer",
+      "meaning": "Cache lifetime in seconds"
+    }
+  },
+  "identity": [
+    "namespace",
+    "id"
+  ],
+  "authority": {
+    "default": "manual",
+    "inherit": "nearest class",
+    "fallback": "provisional",
+    "equalRankConflict": "unresolved"
+  }
+}
